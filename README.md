@@ -30,7 +30,7 @@ As an alternative to using a Python script, you can use this website: [PLOnline]
 ---
 ## Example of a log of a successful patch creation
 ```
-Dev. Max_Shocked-Cat - GitHub
+Dev. Shocked-Cat - GitHub
 Mode: Default
 boot1.bin found state: successfully
 Memory type: EMMC_BOOT
